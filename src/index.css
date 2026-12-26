@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Official Yummy Bites Logo Palette */
+  --color-gold: #f4b41a;
+  --color-gold-deep: #d49608;
+  --color-orange: #ea6a10;
+  --color-orange-deep: #c95607;
+  --color-red: #c8231d;
+  --color-red-deep: #a31b16;
+  --color-brown: #3b2314;
+  --color-obsidian: #161210;
+  --color-canvas: #faf9f6;
+  --color-surface: #f2efe9;
+  --color-line: #e4dfd5;
+  --color-muted: #61544b;
+  --color-veg: #1b6b3e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

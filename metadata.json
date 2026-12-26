@@ -1,0 +1,6 @@
+{
+  "name": "Yummy Bites",
+  "description": "Freshly crafted burgers, tandoori pizzas, crispy momos, loaded fries, and chilled shakes at City Centre, Dhanbad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
